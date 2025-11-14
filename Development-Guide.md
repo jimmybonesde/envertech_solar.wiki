@@ -17,10 +17,15 @@ Feel free to improve the script and share findings in the Discussions section.
 
 ## Structure of the Integration
 custom_components/envertech_solar/
+
 ├── init.py
+
 ├── config_flow.py
+
 ├── manifest.json
+
 ├── sensor.py
+
 └── coordinator.py
 
 ### Contributions Welcome
