@@ -1,4 +1,3 @@
-# Installation
 
 ## 1. Install via HACS
 
